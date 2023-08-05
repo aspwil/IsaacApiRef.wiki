@@ -20,7 +20,9 @@ function mod:<callback name>()
 end
 mod:AddCallback(ModCallbacks.<callback name>, mod.<callback name>)
 ```
-I recommend naming the function name the same thing as the mo0dcallbacks enum.
+I recommend naming the function name the same thing as the modcallbacks enum.
+
+see [https://moddingofisaac.com/docs/rep/enums/ModCallbacks.html](ModCallBacks doc)
 
 # spawning entities
 
