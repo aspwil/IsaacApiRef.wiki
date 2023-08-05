@@ -1,6 +1,6 @@
-## THIS IS A REFRANCE FOR CODE FOR SPECIFIC ACTIONS, ITS USEFUL, BUT NOT A FULL SIZED TUTORIAL.
+## THIS IS A REFERENCE FOR CODE FOR SPECIFIC ACTIONS, ITS USEFUL, BUT NOT A FULL SIZED TUTORIAL.
 
-fields you need to fill out are marked with "<decription>"
+fields you need to fill out are marked with "`<description>`"
 
 ##setup
 
