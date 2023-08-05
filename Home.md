@@ -107,10 +107,12 @@ VOID **The Void**,
 HOME **Home**
 </details>
 then in a callback like [https://moddingofisaac.com/docs/rep/enums/ModCallbacks.html#mc_post_new_room](MC_POST_NEW_ROOM) run
+
 ```lua
 if roomHasCode("<code>")
   --code to run when in room
 end
 ```
+
 the code is the start of the name like "fortNfail-BSMT12" in the earlier example
 
