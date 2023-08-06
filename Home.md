@@ -37,7 +37,7 @@ local pedestal = Isaac.Spawn(EntityType.ENTITY_PICKUP, PickupVariant.PICKUP_COLL
 pedestal.AutoUpdatePrice = false --stops price from changing
 pedestal.Price = PickupPrice.PRICE_TWO_HEARTS
 ```
-see [EntityPickup doc](https://moddingofisaac.com/docs/rep/EntityPickup.html?h=entitypickup)
+see [https://moddingofisaac.com/docs/rep/EntityPickup.html?h=entitypickup](EntityPickup doc)
 
 # rooms
 
@@ -106,7 +106,7 @@ ENDGAME:
 VOID **The Void**,
 HOME **Home**
 </details>
-then in a callback like [https://moddingofisaac.com/docs/rep/enums/ModCallbacks.html#mc_post_new_room](MC_POST_NEW_ROOM) run
+then in a callback like [MC_POST_NEW_ROOM](https://moddingofisaac.com/docs/rep/enums/ModCallbacks.html#mc_post_new_room) run
 
 ```lua
 if roomHasCode("<code>")
