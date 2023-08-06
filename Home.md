@@ -110,7 +110,7 @@ HOME **Home**
 then in a callback like [MC_POST_NEW_ROOM](https://moddingofisaac.com/docs/rep/enums/ModCallbacks.html#mc_post_new_room) run
 
 ```lua
-if roomHasCode("<code>")
+if roomHasCode("<code>") then
   --code to run when in room
 end
 ```
