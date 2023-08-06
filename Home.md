@@ -48,8 +48,15 @@ best way I've found is by directly referencing the name.
 
 if you add custom rooms in your mod, you should add a unique identifier code to the name, and then use this helper function
 ```lua
-local function roomHasCode(code)
-    return string.match(level:GetCurrentRoomDesc().Data.Name, code)
+local function runByRoomName(table) --given a table of (room name -> function) runs the fuction if the player is currently in the room
+    --for each entry in the table
+    for code,toRun in pairs(table) do
+        --check if current room name has the matching code from the provided table
+        if string.match(level:GetCurrentRoomDesc().Data.Name, code) then
+            --run the related function
+            toRun()
+        end
+    end
 end
 ```
 name your room something like `<mod name>-<chapter name><number> <room name>`, make sure each room has a unique code like this at the start of the name
@@ -112,9 +119,14 @@ HOME **Home**
 then in a callback like [MC_POST_NEW_ROOM](https://moddingofisaac.com/docs/rep/enums/ModCallbacks.html#mc_post_new_room) run
 
 ```lua
-if roomHasCode("<code>") then
-  --code to run when in room
-end
+runByRoomName {
+    ["<room name code>"] = function () 
+        --code to run
+    end
+    ["<second room name code>"] = function () 
+        --code to run in second room
+    end
+}
 ```
 
 the code is the start of the name like "fortNfail-BSMT12" in the earlier example
